@@ -1,85 +1,169 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="description" content="Discover the new Model fashion collection: cozy oversized jackets in pink, lilac and blue. Bold colors and effortless style for every look.">
-      <meta name="robots" content="index, follow">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="description"
+      content="Discover the new Model fashion collection: cozy oversized jackets in pink, lilac and blue. Bold colors and effortless style for every look.">
+   <meta name="robots" content="index, follow">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="./img/favicon.png" type="image/x-icon">
+   <!--=============== FAVICON ===============-->
+   <link rel="shortcut icon" href="./img/favicon.png" type="image/x-icon">
 
-      <!--=============== REMIXICONS - (Insert link for icons) ===============-->
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.css">
+   <!--=============== REMIXICONS - (Insert link for icons) ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.css">
 
-      <!--=============== SWIPER CSS - (Insert link for swiperjs) ===============-->
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.3.0/swiper-bundle.min.css">
+   <!--=============== SWIPER CSS - (Insert link for swiperjs) ===============-->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.3.0/swiper-bundle.min.css">
 
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="./css/styles.css">
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="./css/styles.css">
 
-      <title>Model - New Fashion Collection</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         <nav class="nav container">
-            <a href="/index.html" class="nav__logo">
-               <i class="ri-vip-diamond-fill"></i> MODEL
-            </a>
+   <title>Model - New Fashion Collection</title>
+</head>
+<body>
+   <!--==================== HEADER ====================-->
+   <header class="header" id="header">
+      <nav class="nav container">
+         <a href="/index.html" class="nav__logo">
+            <i class="ri-vip-diamond-fill"></i> MODEL
+         </a>
 
-            <div class="nav__menu" id="nav-menu">
-               <ul class="nav__list">
-                  <li>
-                     <a href="#" class="nav__link">Home</a>
-                  </li>
+         <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+               <li>
+                  <a href="#" class="nav__link">Home</a>
+               </li>
 
-                  <li>
-                     <a href="#" class="nav__link">Models</a>
-                  </li>
+               <li>
+                  <a href="#" class="nav__link">Models</a>
+               </li>
 
-                  <li>
-                     <a href="#" class="nav__link">Gallery</a>
-                  </li>
+               <li>
+                  <a href="#" class="nav__link">Gallery</a>
+               </li>
 
-                  <li>
-                     <a href="#" class="nav__link">Women</a>
-                  </li>
+               <li>
+                  <a href="#" class="nav__link">Women</a>
+               </li>
 
-                  <li>
-                     <a href="#" class="nav__link">Contact</a>
-                  </li>
-               </ul>
+               <li>
+                  <a href="#" class="nav__link">Contact</a>
+               </li>
+            </ul>
 
-               <!-- Close -->
-               <button class="nav__close" id="nav-close" aria-label="Close menu">
-                  <i class="ri-close-large-fill"></i>
-               </button>
-            </div>
-
-            <!-- Toggle -->
-            <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
-               <i class="ri-menu-fill"></i>
+            <!-- Close -->
+            <button class="nav__close" id="nav-close" aria-label="Close menu">
+               <i class="ri-close-large-fill"></i>
             </button>
-         </nav>
-      </header>
+         </div>
 
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME ====================-->
-         <section class="home">
+         <!-- Toggle -->
+         <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+            <i class="ri-menu-fill"></i>
+         </button>
+      </nav>
+   </header>
+
+   <!--==================== MAIN ====================-->
+   <main class="main">
+      <!--==================== HOME ====================-->
+      <section class="home">
+         <div class="home__swiper">
+            <div>
+               <article class="home__slide home__slide-pink">
+                  <div class="home__container container">
+                     <div class="home__glow"></div>
+                     <div class="home__titles">
+                        <span class="home__subtitle">New</span>
+                        <h1 class="home__title">Pink</h1>
+                     </div>
+                     <img src="./img/model-1.png" alt="Model with red hair wearing a pink jacket" class="home__img">
+                     <div class="home__card">
+                        <div class="home__card-img">
+                           <img src="./img/model-2.png" alt="Next model wearing a lilac jacket"
+                              class="home__card-model">
+                           <button class="home__card-button" aria-label="Next slide">
+                              <i class="ri-arrow-right-s-fill"></i>
+                           </button>
+                        </div>
+                        <div class="home__card-data">
+                           <span class="home__card-number"></span>
+                           <p class="home__card-description">
+                              Add effortless chic to your attire with this jacket.
+                           </p>
+                        </div>
+                     </div>
+                  </div>
+               </article>
+
+               <article class="home__slide home__slide-lilac">
+                  <div class="home__container container">
+                     <div class="home__glow"></div>
+                     <div class="home__titles">
+                        <span class="home__subtitle">New</span>
+                        <h1 class="home__title">Lilac</h1>
+                     </div>
+                     <img src="./img/model-2.png" alt="Model with fuchsia hair wearing a lilac jacket" class="home__img">
+                     <div class="home__card">
+                        <div class="home__card-img">
+                           <img src="./img/model-3.png" alt="Next model wearing a light blue jacket"
+                              class="home__card-model">
+                           <button class="home__card-button" aria-label="Next slide">
+                              <i class="ri-arrow-right-s-fill"></i>
+                           </button>
+                        </div>
+                        <div class="home__card-data">
+                           <span class="home__card-number"></span>
+                           <p class="home__card-description">
+                              Add effortless chic to your attire with this jacket.
+                           </p>
+                        </div>
+                     </div>
+                  </div>
+               </article>
+               <article class="home__slide home__slide-lightblue">
+                  <div class="home__container container">
+                     <div class="home__glow"></div>
+                     <div class="home__titles">
+                        <span class="home__subtitle">New</span>
+                        <h1 class="home__title">Blue</h1>
+                     </div>
+                     <img src="./img/model-3.png" alt="Model with blue hair wearing a light blue jacket" class="home__img">
+                     <div class="home__card">
+                        <div class="home__card-img">
+                           <img src="./img/model-1.png" alt="Next model wearing a pink jacket"
+                              class="home__card-model">
+                           <button class="home__card-button" aria-label="Next slide">
+                              <i class="ri-arrow-right-s-fill"></i>
+                           </button>
+                        </div>
+                        <div class="home__card-data">
+                           <span class="home__card-number"></span>
+                           <p class="home__card-description">
+                              Add effortless chic to your attire with this jacket.
+                           </p>
+                        </div>
+                     </div>
+                  </div>
+               </article>
+            </div>
+         </div>
+
+         <div class="home__controls container">
             
-         </section>
-      </main>
+         </div>
+      </section>
+   </main>
 
 
-      <!--=============== GSAP - (Insert link for animations) ===============-->
-      <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-      
-      <!--=============== SWIPER JS - (Insert link for swiperjs) ===============-->
-      <script src="https://cdn.jsdelivr.net/npm/swiper@14.3.0/swiper-bundle.min.js"></script>
+   <!--=============== GSAP - (Insert link for animations) ===============-->
+   <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
 
-      <!--=============== MAIN JS ===============-->
-      <script src="./js/main.js"></script>
-   </body>
+   <!--=============== SWIPER JS - (Insert link for swiperjs) ===============-->
+   <script src="https://cdn.jsdelivr.net/npm/swiper@14.3.0/swiper-bundle.min.js"></script>
+
+   <!--=============== MAIN JS ===============-->
+   <script src="./js/main.js"></script>
+</body>
 </html>
