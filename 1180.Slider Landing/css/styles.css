@@ -84,7 +84,10 @@ button {
   cursor: pointer;
 }
 
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
   color: var(--white-color);
   font-weight: var(--font-extra-bold);
   line-height: 100%;
@@ -202,14 +205,78 @@ img {
 }
 
 /*=============== HOME ===============*/
-
-
+.home {
+  position: relative;
+}
+.home__slide {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+.home__container {
+  position: relative;
+  height: 100%;
+}
+.home__slide-pink {
+  background-color: var(--pink-color);
+}
+.home__slide-lilac {
+  background-color: var(--lilac-color);
+}
+.home__slide-lightblue {
+  background-color: var(--lightblue-color);
+}
+.home__glow,
+.home__titles,
+.home__img,
+.home__card {
+  position: absolute;
+}
+.home__glow {
+  width: 344px;
+  height: 344px;
+  left: 0;
+  bottom: 18.75rem;
+  background-color: var(--white-color);
+  border-radius: 50%;
+  opacity: 0.5;
+  filter: blur(60px);
+}
+.home__img {
+  width: 290px;
+  right: -0.5rem;
+  bottom: 0;
+  mask-image: linear-gradient(to bottom hsl(0, 0%, 0%) 70%, transparent 100%);
+}
+.home__card {
+  width: 180px;
+  right: 0;
+  bottom: 3.25rem;
+}
+.home__card-img {
+  position: relative;
+  height: 96px;
+  overflow: hidden;
+}
+.home__card-model {
+  width: 60px;
+  margin: 0.5rem auto 0;
+}
+.home__card-button {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 40px;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  color: var(--white-color);
+  font-size: 1.5rem;
+}
 /*=============== BREAKPOINTS ===============*/
 /* For small devices <> */
 
-
 /* For medium devices <> */
-
 
 /* For large devices <> */
 @media (width >= 1150px) {
@@ -220,7 +287,8 @@ img {
   .nav {
     height: calc(var(--header-height) + 2rem);
   }
-  .nav__toggle, .nav__close {
+  .nav__toggle,
+  .nav__close {
     display: none;
   }
   .nav__logo {
@@ -233,6 +301,5 @@ img {
 }
 
 /* For lower-end devices <> */
-
 
 /* For taller devices <> */
