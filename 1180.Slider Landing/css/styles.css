@@ -124,7 +124,6 @@ img {
   top: 0;
   left: 0;
   z-index: var(--z-fixed);
-  background-color: black;
 }
 
 .nav {
@@ -161,7 +160,7 @@ img {
     top: -120%;
     left: 0;
     width: 100%;
-    background-color: hsla(0, 0%, 0%, 1);
+    background-color: hsla(0, 0%, 0%, 0.05);
     backdrop-filter: blur(16px);
     padding-block: 4rem;
     z-index: var(--z-fixed);
@@ -272,6 +271,116 @@ img {
   place-items: center;
   color: var(--white-color);
   font-size: 1.5rem;
+}
+.home__slide-pink .home__card-img {
+  background-color: var(--lilac-color-light);
+}
+.home__slide-pink .home__card-button {
+  background-color: var(--lilac-color);
+}
+.home__slide-lilac .home__card-img {
+  background-color: var(--lightblue-color-light);
+}
+.home__slide-lilac .home__card-button {
+  background-color: var(--lightblue-color);
+}
+.home__slide-lightblue .home__card-img {
+  background-color: var(--pink-color-light);
+}
+.home__slide-lightblue .home__card-button {
+  background-color: var(--pink-color);
+}
+.home__card-data {
+  display: flex;
+  align-items: center;
+  column-gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.home__card-number {
+  font-size: var(--bigger-font-size);
+  font-weight: var(--font-extra-bold);
+}
+.home__card-description {
+  font-size: var(--smaller-font-size);
+  font-weight: var(--font-semi-bold);
+  text-transform: uppercase;
+}
+.home__titles {
+  left: 0;
+  bottom: 25.75rem;
+  display: flex;
+  align-items: flex-end;
+}
+.home__subtitle,
+.home__title {
+  writing-mode: vertical-rl;
+  rotate: 180deg;
+  text-transform: uppercase;
+}
+.home__subtitle {
+  font-size: var(--bigger-font-size);
+  font-weight: var(--font-extra-bold);
+}
+.home__title {
+  font-size: var(--biggest-font-size);
+  font-weight: var(--font-black);
+  color: hsla(0, 0%, 100%, 0.6);
+}
+.home__controls {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100vh;
+  pointer-events: none;
+  z-index: var(--z-tooltip);
+}
+.home__number,
+.home__count,
+.home__button,
+.home__social {
+  position: absolute;
+  pointer-events: initial;
+}
+.home__number {
+  left: 15rem;
+  bottom: 37.75rem;
+  font-size: var(--bigger-font-size);
+  font-weight: var(--font-extra-bold);
+  overflow: hidden;
+}
+.home__count {
+  left: 0;
+  bottom: 3rem;
+  overflow: hidden;
+}
+.home__number-text,
+.home__count-text {
+  display: block;
+}
+.home__button {
+  bottom: 20.25rem;
+  display: flex;
+  color: var(--white-color);
+  font-size: 2.5rem;
+}
+.home__button-prev {
+  left: 0;
+}
+.home__button-next {
+  right: 0;
+}
+.home__social{
+  left: 0;
+  bottom: 7.5rem;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+.home__social-link{
+  display: flex;
+  color: var(--white-color);
+  font-size: 1.25rem;
 }
 /*=============== BREAKPOINTS ===============*/
 /* For small devices <> */
