@@ -40,6 +40,87 @@ window.addEventListener('scroll', scrollHeader)
 
 
 /*=============== HOME SWIPER ANIMATION ===============*/
+/* Add zeros to the left of the number (1 → 01 or 001) */
+const formatNumber = (number, digits) => String(number).padStart(digits, '0')
+
+/* Home number and home count of the active slide */
+const homeNumber = document.getElementById('home-number'),
+      homeCount = document.getElementById('home-count')
+
+const updateNumbers = (swiper) =>{
+   const current = swiper.realIndex + 1
+
+   homeNumber.textContent = formatNumber(current, 2)
+   homeCount.textContent = formatNumber(current, 3)
+}
+
+/* Roller effect: the old number goes up and the new one comes from below */
+const animateNumbers = (swiper) =>{
+   const numbersText = '.home__number-text, .home__count-text'
+
+   // Stop the previous animation if the slide changes fast
+   gsap.killTweensOf(numbersText)
+
+   // opacity: 1 because gsap.defaults uses opacity: 0
+   gsap.timeline({ defaults: { opacity: 1 } })
+       .to(numbersText, {yPercent: -100, duration: 0.35, ease: 'power2.in',
+                         onComplete: () => updateNumbers(swiper)})
+       .set(numbersText, {yPercent: 100})
+       .to(numbersText, {yPercent: 0, duration: 0.45, ease: 'power3.out'})
+}
+
+/* Add swiper slider */
+const swiperHome = new Swiper('.home__swiper', {
+   loop: true,
+   speed: 800,
+   effect: 'fade',
+   fadeEffect: {
+      crossFade: true,
+   },
+   parallax: true,
+   grabCursor: true,
+   keyboard: {
+      enabled: true,
+   },
+
+   navigation: {
+      nextEl: '.home__button-next',
+      prevEl: '.home__button-prev',
+   },
+   autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+   },
+
+   on: {
+      init(){
+         const total = this.slides.length
+
+         // Each home card shows the number of the next slide
+         this.slides.forEach(slide =>{
+            const next = (Number(slide.dataset.swiperSlideIndex) + 1) % total + 1
+
+            slide.querySelector('.home__card-number').textContent = formatNumber(next, 2)
+         })
+
+         updateNumbers(this)
+      },
+   },
+})
+
+/* Animate the numbers only after the slider starts (not on init) */
+swiperHome.on('slideChange', () => animateNumbers(swiperHome))
+
+/* Autoplay waits until the GSAP animation of the page ends */
+swiperHome.autoplay.stop()
+
+/* Next slide with the home card button */
+const cardButtons = document.querySelectorAll('.home__card-button')
+
+cardButtons.forEach(button => button.addEventListener('click', () =>{
+   swiperHome.slideNext()
+}))
+
 
 
 /*=============== GSAP ANIMATION ===============*/
