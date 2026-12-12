@@ -370,23 +370,46 @@ img {
 .home__button-next {
   right: 0;
 }
-.home__social{
+.home__social {
   left: 0;
   bottom: 7.5rem;
   display: flex;
   flex-direction: column;
   row-gap: 1rem;
 }
-.home__social-link{
+.home__social-link {
   display: flex;
   color: var(--white-color);
   font-size: 1.25rem;
 }
 /*=============== BREAKPOINTS ===============*/
 /* For small devices <> */
-
+@media (width <= 370px) {
+  .home__img {
+    width: 240px;
+  }
+}
 /* For medium devices <> */
-
+@media (width >= 540px) {
+  .home__container,
+  .home__controls {
+    max-width: 450px;
+    margin-inline: auto;
+  }
+  .home__img {
+    right: 3rem;
+  }
+}
+@media (width >= 768px) {
+  .home__container,
+  .home__controls {
+    max-width: 750px;
+    margin-inline: auto;
+  }
+  .home__img {
+    right: 16rem;
+  }
+}
 /* For large devices <> */
 @media (width >= 1150px) {
   .container {
@@ -407,8 +430,83 @@ img {
     flex-direction: row;
     column-gap: 4rem;
   }
+  .home__container,
+  .home__controls {
+    max-width: 1120px;
+    height: 860px;
+  }
+  .home__slide {
+    height: 860px;
+  }
+  .home__glow {
+    width: 640px;
+    height: 640px;
+    left: 17.5rem;
+    bottom: 5rem;
+    filter: blur(100px);
+  }
+  .home__titles {
+    left: 9rem;
+    bottom: 7.5rem;
+  }
+  .home__img {
+    width: 400px;
+    left: 24.5rem;
+  }
+  .home__number {
+    left: 27.5rem;
+    bottom: 39rem;
+  }
+  .home__card {
+    width: 288px;
+    bottom: 4.5rem;
+  }
+  .home__card-img {
+    height: 152px;
+  }
+  .home__card-model {
+    width: 96px;
+    margin-top: 1rem;
+  }
+  .home__card-button {
+    width: 56px;
+    font-size: 2rem;
+  }
+  .home__card-data {
+    column-gap: 1rem;
+    margin-top: 1rem;
+  }
+  .home__count {
+    bottom: 4rem;
+  }
+  .home__button {
+    bottom: 25.5rem;
+    font-size: 3.5rem;
+  }
+  .home__social {
+    left: 9rem;
+    bottom: 4rem;
+    flex-direction: row;
+    column-gap: 1.5rem;
+  }
+  .home__social-link {
+    font-size: 1.5rem;
+  }
 }
 
 /* For lower-end devices <> */
-
+@media (width <= 420px) and (height <= 720px) {
+  .home__container,
+  .home__controls,
+  .home__slide {
+    height: 780px;
+  }
+}
 /* For taller devices <> */
+@media (width >= 1536px) and (height >= 864px) {
+  .home__container,
+  .home__controls,
+  .home__slide {
+    height: 100vh;
+  }
+}

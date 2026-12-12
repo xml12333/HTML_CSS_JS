@@ -121,6 +121,15 @@ cardButtons.forEach(button => button.addEventListener('click', () =>{
    swiperHome.slideNext()
 }))
 
-
-
 /*=============== GSAP ANIMATION ===============*/
+gsap.defaults({ opacity: 0, ease: 'back.out(1.6)', duration: 1.4 })
+
+const tl = gsap.timeline({ onComplete: () => swiperHome.autoplay.start() })
+
+tl.from('.nav > *', {y: -30}, '.3')
+  .from('.home__glow', {scale: 0}, '.6')
+  .from('.home__img', {y: -200}, '.9')
+  .from('.home__titles', {y: -200}, '1.3')
+  .from('.home__number', {y: -30}, '1.6')
+  .from('.home__card', {y: 120}, '1.8')
+  .from('.home__button, .home__social, .home__count', {y: 120}, '2.1')
