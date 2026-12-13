@@ -1174,3 +1174,4 @@
 |1178| [Carousel](https://github.com/xml12333/HTML_CSS_JS/tree/main/1178.Carousel)| [Demo](https://nikt.com.ua/projects/htmlCssJs/1178.Carousel/)|
 |1179| [Cookies Website](https://github.com/xml12333/HTML_CSS_JS/tree/main/1179.Cookies%20Website)| [Demo](https://nikt.com.ua/projects/htmlCssJs/1179.Cookies%20Website/)|
 |1180| [Slider Landing](https://github.com/xml12333/HTML_CSS_JS/tree/main/1180.Slider%20Landing)| [Demo](https://nikt.com.ua/projects/htmlCssJs/1180.Slider%20Landing/)|
+|1181| [Verifiction](https://github.com/xml12333/HTML_CSS_JS/tree/main/1181.Verifiction)| [Demo](https://nikt.com.ua/projects/htmlCssJs/1181.Verifiction/)|
