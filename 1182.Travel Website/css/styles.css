@@ -1,0 +1,438 @@
+/*=============== GOOGLE FONTS - Insert link for typography ===============*/
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap");
+
+/*=============== VARIABLES CSS ===============*/
+:root {
+  --header-height: 4rem;
+
+  /*========== Colors ==========*/
+  /*Color mode HSL(hue, saturation, lightness)*/
+  --first-color: hsl(75, 80%, 11%);
+  --first-color-alt: hsl(75, 80%, 8%);
+  --first-color-light: hsl(75, 20%, 40%);
+  --first-color-lighten: hsl(75, 40%, 94%);
+  --title-color: hsl(75, 8%, 6%);
+  --text-color: hsl(75, 2%, 45%);
+  --text-color-light: hsl(75, 4%, 72%);
+  --white-color: hsl(0, 0%, 100%);
+  --star-color: hsl(41, 96%, 54%);
+  --body-color: hsl(0, 0%, 100%);
+  --container-color: hsl(75, 6%, 97%);
+
+  /*========== Font and typography ==========*/
+  /*.5rem = 8px | 1rem = 16px ...*/
+  --body-font: "Instrument Sans", sans-serif;
+  --biggest-font-size: 3.5rem;
+  --bigger-font-size: 2rem;
+  --big-font-size: 1.5rem;
+  --h1-font-size: 1.5rem;
+  --h2-font-size: 1.25rem;
+  --h3-font-size: 1rem;
+  --normal-font-size: 0.938rem;
+  --small-font-size: 0.813rem;
+  --smaller-font-size: 0.75rem;
+
+  /*========== Font weight ==========*/
+  --font-regular: 400;
+  --font-medium: 500;
+
+  /*========== z index ==========*/
+  --z-tooltip: 10;
+  --z-fixed: 100;
+}
+
+/*========== Responsive typography ==========*/
+@media (width >= 1150px) {
+  :root {
+    --biggest-font-size: 6rem;
+    --bigger-font-size: 4rem;
+    --big-font-size: 3rem;
+    --h1-font-size: 3rem;
+    --h2-font-size: 1.5rem;
+    --h3-font-size: 1.25rem;
+    --normal-font-size: 1rem;
+    --small-font-size: 0.875rem;
+    --smaller-font-size: 0.813rem;
+  }
+}
+
+/*=============== BASE ===============*/
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body,
+input,
+button {
+  font-family: var(--body-font);
+  font-size: var(--normal-font-size);
+}
+
+body {
+  background-color: var(--body-color);
+  color: var(--text-color);
+}
+
+input,
+button {
+  background: none;
+  border: none;
+  outline: none;
+}
+
+h1, h2, h3, h4 {
+  color: var(--title-color);
+  font-weight: var(--font-medium);
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/*=============== REUSABLE CSS CLASSES ===============*/
+.container {
+  max-width: 1120px;
+  margin-inline: 1rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.section {
+  padding-block: 5rem 1rem;
+}
+
+.section__title {
+  font-size: var(--big-font-size);
+  margin-bottom: 1.5rem;
+}
+
+.section__subtitle {
+  display: block;
+  font-size: var(--normal-font-size);
+  font-weight: var(--font-medium);
+  text-transform: uppercase;
+  color: var(--first-color);
+  margin-bottom: 0.75rem;
+}
+
+.main {
+  overflow: hidden;
+}
+
+/*=============== BUTTON ===============*/
+.button {
+  display: inline-flex;
+  align-items: center;
+  column-gap: 0.5rem;
+  background-color: var(--first-color);
+  color: var(--white-color);
+  font-weight: var(--font-medium);
+  padding: 1rem 1.5rem;
+  border-radius: 4rem;
+  transition: background-color 0.4s;
+}
+
+.button i {
+  font-size: 1.5rem;
+  font-weight: initial;
+  transition: transform 0.4s;
+}
+
+.button:hover {
+  background-color: var(--first-color-alt);
+}
+
+.button:hover i {
+  transform: translateX(0.5rem);
+}
+
+/*=============== HEADER & NAV ===============*/
+.header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background-color: #000;
+  z-index: var(--z-fixed);
+  transition: background-color 0.4s, box-shadow 0.4s;
+}
+
+.nav {
+  position: relative;
+  height: var(--header-height);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav__logo {
+  color: var(--white-color);
+  font-size: var(--h3-font-size);
+  font-weight: var(--font-medium);
+  transition: color 0.4s;
+}
+
+.nav__toggle {
+  color: var(--white-color);
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: color 0.4s;
+}
+
+/* Navigation for mobile devices <> */
+@media (width <= 1150px) {
+  .nav__menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    background-color: var(--body-color);
+    box-shadow: -2px 0 16px hsla(0, 0%, 0%, 0.1);
+    width: 80%;
+    height: 100%;
+    padding: 7rem 1.5rem 1.5rem;
+    z-index: var(--z-fixed);
+    transition: right 0.4s;
+  }
+}
+
+.nav__menu-logo {
+  position: absolute;
+  top: 1.25rem;
+  left: 1.5rem;
+  color: var(--title-color);
+  font-size: var(--h3-font-size);
+  font-weight: var(--font-medium);
+}
+
+.nav__list {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid hsla(75, 4%, 72%, 0.4);
+  margin-bottom: 2rem;
+}
+
+.nav__link {
+  color: var(--text-color);
+  font-size: var(--h1-font-size);
+  font-weight: var(--font-medium);
+  transition: color 0.4s;
+}
+
+.nav__link:hover {
+  color: var(--first-color);
+}
+
+.nav__button {
+  width: 100%;
+  justify-content: center;
+}
+
+.nav__social {
+  position: absolute;
+  left: 1.5rem;
+  bottom: 1.5rem;
+}
+
+.nav__social-title {
+  display: block;
+  font-size: var(--smaller-font-size);
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.nav__social-links {
+  display: flex;
+  column-gap: 0.5rem;
+}
+
+.nav__social-link {
+  width: 40px;
+  height: 40px;
+  background-color: var(--container-color);
+  color: var(--title-color);
+  font-size: 1.5rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  transition: background-color 0.4s, color 0.4s;
+}
+
+.nav__social-link:hover {
+  background-color: var(--first-color);
+  color: var(--white-color);
+}
+
+.nav__close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  color: var(--title-color);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* Show menu */
+.show-menu {
+  right: 0;
+}
+
+/* Change header styles */
+.scroll-header {
+  background-color: var(--body-color);
+  box-shadow: 0 2px 16px hsla(0, 0%, 0%, 0.1);
+}
+
+.scroll-header :is(.nav__logo, .nav__toggle) {
+  color: var(--title-color);
+}
+
+/* Active link */
+.active-link {
+  color: var(--first-color);
+}
+
+/*=============== HOME SECTION ===============*/
+
+
+/* Active tag */
+
+
+/*=============== TOUR SECTION ===============*/
+
+
+/*=============== EXPLORE SECTION ===============*/
+
+
+/*=============== DESTINATION SECTION ===============*/
+
+
+/*=============== STEPS SECTION ===============*/
+
+
+/* Active step */
+
+
+/* When hovering another step, the active one is hidden */
+
+
+/*=============== EXPERIENCE SECTION ===============*/
+
+
+/*=============== FOOTER ===============*/
+
+
+/*=============== SCROLL BAR ===============*/
+
+
+/*=============== SCROLL UP ===============*/
+
+
+/* Show Scroll Up */
+
+
+/*=============== BREAKPOINTS ===============*/
+/* For small devices <> */
+
+
+/* For medium devices <> */
+
+
+/* For large devices <> */
+@media (width >= 1150px) {
+  .container {
+    margin-inline: auto;
+  }
+
+  .section {
+    padding-block: 7rem 3rem;
+  }
+  .section__subtitle {
+    font-size: var(--h3-font-size);
+    margin-bottom: 1rem;
+  }
+
+  .scrollup {
+    right: 3rem;
+  }
+
+  .nav {
+    height: calc(var(--header-height) + 1.5rem);
+  }
+  .nav__toggle, 
+  .nav__close, 
+  .nav__menu-logo, 
+  .nav__social {
+    display: none;
+  }
+  .nav__menu {
+    width: initial;
+  }
+  .nav__list {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    flex-direction: row;
+    column-gap: 2rem;
+    padding: 0;
+    border: none;
+    margin: 0;
+  }
+  .nav__link {
+    color: var(--white-color);
+    font-size: var(--normal-font-size);
+  }
+  .nav__link:hover {
+    color: var(--text-color-light);
+  }
+  .nav__button {
+    width: initial;
+    background-color: var(--white-color);
+    color: var(--title-color);
+  }
+  .nav__button:hover {
+    background-color: var(--container-color);
+  }
+
+  .active-link {
+    color: var(--white-color);
+  }
+
+  .scroll-header .nav__link {
+    color: var(--text-color);
+  }
+  .scroll-header .nav__link:hover {
+    color: var(--first-color);
+  }
+  .scroll-header .active-link {
+    color: var(--first-color);
+  }
+  .scroll-header .nav__button {
+    background-color: var(--first-color);
+    color: var(--white-color);
+  }
+  .scroll-header .nav__button:hover {
+    background-color: var(--first-color-alt);
+  }
+}
