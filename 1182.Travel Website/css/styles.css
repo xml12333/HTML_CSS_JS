@@ -86,7 +86,10 @@ button {
   outline: none;
 }
 
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
   color: var(--title-color);
   font-weight: var(--font-medium);
 }
@@ -171,9 +174,11 @@ img {
   width: 100%;
   top: 0;
   left: 0;
-  background-color: #000;
+  background-color: transparent;
   z-index: var(--z-fixed);
-  transition: background-color 0.4s, box-shadow 0.4s;
+  transition:
+    background-color 0.4s,
+    box-shadow 0.4s;
 }
 
 .nav {
@@ -275,7 +280,9 @@ img {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  transition: background-color 0.4s, color 0.4s;
+  transition:
+    background-color 0.4s,
+    color 0.4s;
 }
 
 .nav__social-link:hover {
@@ -313,50 +320,131 @@ img {
 }
 
 /*=============== HOME SECTION ===============*/
-
-
+.home {
+  position: relative;
+  padding-block: 0;
+  overflow: hidden;
+}
+.home__bg,
+.home__new,
+.home__shadow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.home__bg,
+.home__new {
+  object-fit: cover;
+  object-position: center;
+}
+.home__new {
+  visibility: hidden;
+  pointer-events: none;
+}
+.home__shadow {
+  background: linear-gradient(
+    180deg,
+    hsla(0, 0%, 0%, 0.4) 0%,
+    hsla(0, 0%, 0%, 0) 45%,
+    hsla(0, 0%, 0%, 0) 70%,
+    hsla(0, 0%, 0%, 0.4) 100%
+  );
+}
+.home__container {
+  position: relative;
+  padding-block: 10rem 3rem;
+  align-content: space-between;
+  row-gap: 10rem;
+}
+.home__title {
+  color: var(--white-color);
+  font-size: var(--biggest-font-size);
+  line-height: 120%;
+  margin-bottom: 3rem;
+}
+.home__button {
+  background-color: var(--white-color);
+  color: var(--title-color);
+}
+.home__button:hover {
+  background-color: var(--container-color);
+}
+.home__info {
+  display: grid;
+  row-gap: 2rem;
+}
+.home__rewiews {
+  display: flex;
+  align-items: center;
+  column-gap: 1.5rem;
+}
+.home__profiles {
+  display: flex;
+}
+.home__profile {
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--white-color);
+  border-radius: 50%;
+  object-fit: cover;
+}
+.home__profile:not(:first-child) {
+  margin-left: -0.75rem;
+}
+.home__booked {
+  color: var(--white-color);
+  font-size: var(--small-font-size);
+}
+.home__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.home__tag {
+  background-color: hsla(0, 0%, 100%, 0.2);
+  backdrop-filter: blur(8px);
+  color: var(--white-color);
+  font-size: var(--small-font-size);
+  padding: 0.5rem 1rem;
+  border-radius: 4rem;
+  cursor: pointer;
+  transition:
+    background-color 0.4s,
+    color 0.4s;
+}
+.home__tag:hover {
+  background-color: hsla(0, 0%, 100%, 0.3);
+}
 /* Active tag */
-
 
 /*=============== TOUR SECTION ===============*/
 
-
 /*=============== EXPLORE SECTION ===============*/
-
 
 /*=============== DESTINATION SECTION ===============*/
 
-
 /*=============== STEPS SECTION ===============*/
-
 
 /* Active step */
 
-
 /* When hovering another step, the active one is hidden */
-
 
 /*=============== EXPERIENCE SECTION ===============*/
 
-
 /*=============== FOOTER ===============*/
-
 
 /*=============== SCROLL BAR ===============*/
 
-
 /*=============== SCROLL UP ===============*/
 
-
 /* Show Scroll Up */
-
 
 /*=============== BREAKPOINTS ===============*/
 /* For small devices <> */
 
-
 /* For medium devices <> */
-
 
 /* For large devices <> */
 @media (width >= 1150px) {
@@ -379,9 +467,9 @@ img {
   .nav {
     height: calc(var(--header-height) + 1.5rem);
   }
-  .nav__toggle, 
-  .nav__close, 
-  .nav__menu-logo, 
+  .nav__toggle,
+  .nav__close,
+  .nav__menu-logo,
   .nav__social {
     display: none;
   }
