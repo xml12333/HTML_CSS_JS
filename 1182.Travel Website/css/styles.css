@@ -418,7 +418,13 @@ img {
   background-color: hsla(0, 0%, 100%, 0.3);
 }
 /* Active tag */
-
+.active-tag {
+  background-color: var(--white-color);
+  color: var(--title-color);
+}
+.active-tag:hover {
+  background-color: var(--white-color);
+}
 /*=============== TOUR SECTION ===============*/
 
 /*=============== EXPLORE SECTION ===============*/
