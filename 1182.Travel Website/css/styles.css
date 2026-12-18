@@ -426,7 +426,46 @@ img {
   background-color: var(--white-color);
 }
 /*=============== TOUR SECTION ===============*/
-
+.tour__countainer {
+  row-gap: 3rem;
+}
+.tour__swiper {
+  width: 100%;
+  padding-inline: 1rem;
+}
+.tour__card {
+  width: 240px;
+}
+.tour__img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+.tour__info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.tour__name {
+  font-size: var(--h3-font-size);
+}
+.tour__link {
+  display: inline-flex;
+  align-items: center;
+  column-gap: 0.5rem;
+  color: var(--title-color);
+  font-size: var(--smaller-font-size);
+  text-transform: uppercase;
+}
+.tour__link i {
+  font-size: 1rem;
+  transition: transform 0.4s;
+}
+.tour__link:hover i {
+  transform: translateX(0.25rem);
+}
 /*=============== EXPLORE SECTION ===============*/
 
 /*=============== DESTINATION SECTION ===============*/
