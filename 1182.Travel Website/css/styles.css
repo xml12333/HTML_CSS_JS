@@ -537,7 +537,73 @@ img {
   transform: scale(1.1);
 }
 /*=============== DESTINATION SECTION ===============*/
-
+.destination__container {
+  row-gap: 3rem;
+}
+.destination__data {
+  text-align: center;
+}
+.destination__cards {
+  grid-template-columns: repeat(2, 1fr);
+}
+.destination__card {
+  background-color: var(--container-color);
+  border-radius: 1rem;
+  overflow: hidden;
+  transition:
+    transform 0.4s,
+    box-shadow 0.4s;
+}
+.destination__card:hover {
+  transform: translateY(-0.5rem);
+  box-shadow: 0 16px 32px hsla(75, 40%, 10%, 0.12);
+}
+.destination__img {
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
+.destination__content {
+  padding: 1rem;
+}
+.destination__name {
+  font-size: var(--h3-font-size);
+  margin-bottom: 0.5rem;
+}
+.destination__location,
+.destination__rating {
+  display: flex;
+  align-items: center;
+  font-size: var(--smaller-font-size);
+}
+.destination__location {
+  column-gap: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+.destination__location i {
+  color: var(--first-color);
+}
+.destination__rating {
+  column-gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.destination__stars {
+  display: flex;
+  color: var(--star-color);
+}
+.desitnation__price {
+  color: var(--title-color);
+  font-size: var(--h2-font-size);
+  font-weight: var(--font-medium);
+}
+.desitnation__price span {
+  color: var(--text-color);
+  font-size: var(--small-font-size);
+  font-weight: var(--font-regular);
+}
+.destination__button {
+  justify-self: center;
+}
 /*=============== STEPS SECTION ===============*/
 
 /* Active step */
