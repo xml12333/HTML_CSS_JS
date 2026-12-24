@@ -605,11 +605,78 @@ img {
   justify-self: center;
 }
 /*=============== STEPS SECTION ===============*/
-
+.steps__container {
+  row-gap: 3rem;
+}
+.steps__cards {
+  row-gap: 0.5rem;
+}
+.steps__card {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  column-gap: 1rem;
+  align-items: flex-start;
+  padding: 1rem 1rem 2rem;
+  border-radius: 1rem;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  cursor: default;
+}
+.steps__icon {
+  width: 40px;
+  height: 40px;
+  background-color: var(--container-color);
+  color: var(--title-color);
+  font-size: 1.25rem;
+  border-radius: 0.5rem;
+  display: grid;
+  place-items: center;
+  transition: background-color 0.4s;
+}
+.steps__title {
+  font-size: var(--h3-font-size);
+  margin-bottom: 0.75rem;
+}
+.steps__description {
+  font-size: var(--small-font-size);
+}
+.steps__img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+.steps__card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--container-color);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.4s;
+  z-index: -1;
+}
+.steps__card:hover::before {
+  transform: scaleY(1);
+}
+.steps__card:hover .steps__icon {
+  background-color: var(--body-color);
+}
 /* Active step */
+.active-step::before {
+  transform: scaleY(1);
+}
+.active-step .steps__icon {
+  background-color: var(--body-color);
+}
 
 /* When hovering another step, the active one is hidden */
-
+.steps__cards:hover .active-step:not(:hover)::before {
+  transform: scaleY(0);
+}
+.steps__cards:hover .active-step:not(:hover) .steps__icon {
+  background-color: var(--container-color);
+}
 /*=============== EXPERIENCE SECTION ===============*/
 
 /*=============== FOOTER ===============*/
