@@ -744,7 +744,115 @@ img {
   transform: rotate(90deg);
 }
 /*=============== FOOTER ===============*/
-
+.footer {
+  background-color: var(--first-color);
+  padding-block: 3rem 2rem;
+  color: var(--text-color-light);
+}
+.footer__container {
+  row-gap: 3rem;
+}
+.footer__logo {
+  display: inline-block;
+  color: var(--white-color);
+  font-size: var(--h3-font-size);
+  font-weight: var(--font-medium);
+  margin-bottom: 1rem;
+}
+.footer__description {
+  margin-bottom: 1.5rem;
+}
+.footer__contact,
+.footer__links {
+  display: grid;
+  row-gap: 0.75rem;
+}
+.footer__contact-link {
+  display: inline-flex;
+  align-items: center;
+  column-gap: 0.5rem;
+  color: var(--text-color-light);
+  font-size: var(--small-font-size);
+  transition: color 0.4s;
+}
+.footer__contact-link i {
+  font-size: 1.25rem;
+}
+.footer__contact-link:hover {
+  color: var(--white-color);
+}
+.footer__content {
+  grid-template-columns: repeat(2, 1fr);
+}
+.footer__title {
+  color: var(--white-color);
+  font-size: var(--h3-font-size);
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.footer__link {
+  color: var(--text-color-light);
+  transition: color 0.4s;
+}
+.footer__link:hover {
+  color: var(--white-color);
+}
+.footer__subtitle {
+  color: var(--white-color);
+  font-size: var(--smaller-font-size);
+  font-weight: var(--font-regular);
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.footer__based {
+  display: grid;
+  row-gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+.footer__based-info {
+  display: flex;
+  align-items: center;
+  column-gap: 0.5rem;
+  font-size: var(--small-font-size);
+}
+.footer__based-info i {
+  font-size: 1.25rem;
+}
+.footer__social {
+  display: flex;
+  column-gap: 0.75rem;
+}
+.footer__social-link {
+  color: var(--text-color-light);
+  font-size: 1.25rem;
+  transition: color 0.4s;
+}
+.footer__social-link:hover {
+  color: var(--white-color);
+}
+.footer__group {
+  display: grid;
+  row-gap: 1.5rem;
+  border-top: 1px solid hsla(0, 0%, 100%, 0.1);
+  padding-top: 3rem;
+  margin-top: 1rem;
+}
+.footer__copy {
+  font-size: var(--smaller-font-size);
+  text-align: center;
+}
+.footer__privacy {
+  display: flex;
+  justify-content: space-between;
+}
+.footer__privacy a {
+  color: var(--text-color-light);
+  font-size: var(--smaller-font-size);
+  transition: color 0.4s;
+}
+.footer__privacy a:hover {
+  color: var(--white-color);
+}
 /*=============== SCROLL BAR ===============*/
 
 /*=============== SCROLL UP ===============*/
