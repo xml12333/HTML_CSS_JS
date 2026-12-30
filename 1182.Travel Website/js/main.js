@@ -89,7 +89,7 @@ const scrollActive = () => {
 window.addEventListener('scroll', scrollActive)
 
 /*=============== HOME BACKGROUND CHANGE ===============*/
-sap.registerPlugin(CustomEase)
+gsap.registerPlugin(CustomEase)
 CustomEase.create('travel', '0.76, 0, 0.24, 1')
 
 const home = document.getElementById('home'),

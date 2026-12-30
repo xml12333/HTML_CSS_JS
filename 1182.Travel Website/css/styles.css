@@ -890,9 +890,60 @@ img {
 }
 /*=============== BREAKPOINTS ===============*/
 /* For small devices <> */
-
+@media (width <= 340px) {
+  .home__title {
+    font-size: 3rem;
+  }
+  .destination__cards {
+    grid-template-columns: 240px;
+    justify-content: center;
+  }
+  .footer__content {
+    grid-template-columns: 1fr;
+  }
+}
 /* For medium devices <> */
-
+@media (width >= 540px) {
+  .nav__menu {
+    width: 50%;
+  }
+  .home__container,
+  .tour__countainer,
+  .explore__container,
+  .destination__container,
+  .steps__container,
+  .experience__data,
+  .footer__container {
+    grid-template-columns: 500px;
+    justify-content: center;
+  }
+  .tour__data {
+    margin-inline: 0;
+  }
+  .tour__swiper {
+    padding-inline: 0;
+  }
+  .steps__img {
+    width: 400px;
+    justify-self: center;
+  }
+  .footer__description {
+    width: 500px;
+  }
+}
+@media (width >= 768px) {
+  .home__container,
+  .tour__countainer,
+  .explore__container,
+  .destination__container,
+  .steps__container,
+  .footer__container {
+    grid-template-columns: 620px;
+  }
+  .explore__card {
+    height: 280px;
+  }
+}
 /* For large devices <> */
 @media (width >= 1150px) {
   .container {
