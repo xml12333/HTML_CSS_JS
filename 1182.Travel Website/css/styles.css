@@ -1022,103 +1022,197 @@ img {
     background-color: var(--first-color-alt);
   }
 
-  .home{
+  .home {
     padding-block: 0;
   }
-  .home__container{
+  .home__container {
     grid-template-columns: initial;
     justify-content: initial;
     padding-bottom: 4rem;
   }
-  .home__title{
+  .home__title {
     margin-bottom: 4rem;
   }
-  .home__info{
+  .home__info {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
   }
-  .home__profile{
+  .home__profile {
     width: 48px;
     height: 48px;
   }
-  .home__tag{
+  .home__tag {
     font-size: var(--normal-font-size);
-    padding: 0.5rem .75rem;
+    padding: 0.5rem 0.75rem;
   }
-  .home__tags{
+  .home__tags {
     gap: 1rem;
   }
-  .tour__countainer{
+  .tour__countainer {
     grid-template-columns: 1fr;
     row-gap: 4rem;
   }
-  .tour__data{
+  .tour__data {
     width: 100%;
     margin-inline: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
   }
-  .tour__data .section__title{
+  .tour__data .section__title {
     max-width: 620px;
     margin-bottom: 0;
   }
-  .tour__swiper{
+  .tour__swiper {
     max-width: 1120px;
     padding-inline: 0;
   }
-  .tour__img{
+  .tour__img {
     height: 476px;
     margin-bottom: 1.5rem;
   }
-  .tour__name{
+  .tour__name {
     font-size: var(--h2-font-size);
   }
-  .tour__link{
+  .tour__link {
     font-size: var(--small-font-size);
   }
-  .explore__container{
+  .explore__container {
     grid-template-columns: initial;
     row-gap: 4rem;
   }
-  .explore__data{
+  .explore__data {
     display: flex;
     justify-content: space-between;
     align-items: center;
   }
-  .explore__data .section__title{
+  .explore__data .section__title {
     margin-bottom: 0;
   }
-  .explore__description{
+  .explore__description {
     max-width: 384px;
   }
-  .explore__cards{
+  .explore__cards {
     display: flex;
     flex-wrap: wrap;
   }
-  .explore__card{
+  .explore__card {
     width: 453px;
     height: 350px;
     border-radius: 2rem;
   }
-  .explore__card:is(:nth-child(1), :nth-child(4)){
+  .explore__card:is(:nth-child(1), :nth-child(4)) {
     width: 643px;
   }
   .explore__card:is(:nth-child(2), :nth-child(3)) .explore__info {
     flex-direction: row;
     align-items: center;
   }
-  .explore__info{
+  .explore__info {
     left: 3rem;
     right: 2rem;
     bottom: 2rem;
   }
-  .explore__name{
+  .explore__name {
     font-size: var(--h2-font-size);
   }
-  .explore__button{
+  .explore__button {
     font-size: var(--normal-font-size);
   }
-  
+  .destination__container {
+    grid-template-columns: initial;
+    row-gap: 4rem;
+  }
+  .destination__description {
+    max-width: 600px;
+    margin-inline: auto;
+  }
+  .destination__cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .destination__card {
+    border-radius: 1.5rem;
+  }
+  .destination__location,
+  .destination__rating {
+    font-size: var(--small-font-size);
+  }
+  .destination__location i,
+  .destination__rating i {
+    font-size: 1rem;
+  }
+  .destination__rating {
+    margin-bottom: 1.5rem;
+  }
+  .steps__container {
+    grid-template-columns: 550px 530px;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .steps__img {
+    order: -1;
+    width: 500px;
+    justify-self: initial;
+  }
+  .steps__card {
+    padding: 1.25rem 2rem 2rem 1.25rem;
+  }
+  .steps__description {
+    font-size: var(--normal-font-size);
+  }
+  .experience {
+    padding-bottom: 0;
+  }
+  .experience__container {
+    height: 750px;
+  }
+  .experience__data {
+    grid-template-columns: 630px;
+  }
+  .footer {
+    padding-block: 3rem 2rem;
+  }
+  .footer__container {
+    grid-template-columns: 500px max-content;
+    justify-content: space-between;
+  }
+  .footer__logo {
+    font-size: var(--h2-font-size);
+    margin-bottom: 1.25rem;
+  }
+  .footer__description {
+    font-size: var(--h3-font-size);
+    margin-bottom: 4rem;
+  }
+  .footer__contact {
+    display: flex;
+    justify-content: space-between;
+  }
+  .footer__contact-link,
+  .footer__link,
+  .footer__based-info {
+    font-size: var(--normal-font-size);
+  }
+  .footer__content {
+    grid-template-columns: repeat(2, max-content);
+    column-gap: 8rem;
+  }
+  .footer__title {
+    margin-bottom: 1.25rem;
+  }
+  .footer__subtitle {
+    font-size: var(--normal-font-size);
+    margin-bottom: 1.25rem;
+  }
+  .footer__group {
+    grid-column: 1/-1;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 6rem;
+    margin-top: 2rem;
+  }
+  .footer__privacy {
+    column-gap: 1.5rem;
+  }
 }
